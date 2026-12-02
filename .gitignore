@@ -1,0 +1,28 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# Python 虚拟环境
+.venv/
+venv/
+
+# 程序生成的结果
+outputs/
+*.log
+
+# 本地标定数据
+board_calibration.npz
+
+# 前期练习代码
+practices/
+
+# 实验现场原始照片
+/vision/images/
+
+# 编辑器本地配置
+.vscode/
+
+# 环境变量及敏感配置
+.env
+.env.*
